@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 | Notebook | Colab | Description |
 |----------|-------|-------------|
-| `01-polynomial-double-descent.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/code/01-polynomial-double-descent.ipynb) | Demonstrates the double descent phenomenon in polynomial curve fitting. Includes Picard plot analysis. |
+| `01-polynomial-double-descent.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/01-polynomial-double-descent.ipynb) | Demonstrates the double descent phenomenon in polynomial curve fitting. Includes Picard plot analysis. |
 
 ## Usage
 

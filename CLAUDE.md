@@ -75,8 +75,8 @@ noise = random.normal(noise_key, shape=(n,))
            !git clone https://github.com/lruthotto/CompMathAndAICourse.git {repo_dir}
            %pip install -q jax jaxlib
 
-       sys.path.append(repo_dir + 'code/')
-       os.chdir(repo_dir + 'code/')
+       sys.path.append(repo_dir)
+       os.chdir(repo_dir)
        print(f"Running on Colab, repo cloned to {repo_dir}")
    ```
 
@@ -122,7 +122,7 @@ When adding a new notebook:
 2. Update `requirements.txt` if new dependencies needed
 3. Update `README.md`:
    - Add row to Notebooks table
-   - Include Colab badge: `[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/code/{NOTEBOOK_PATH})`
+   - Include Colab badge: `[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/{NOTEBOOK_PATH})`
 
 ### Testing
 
