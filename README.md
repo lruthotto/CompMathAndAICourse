@@ -10,7 +10,7 @@ This repository contains reproducible code examples for the **NSF CBMS 2025: Com
 
 **Resources:**
 - [Conference Flyer (PDF)](https://www.math.uh.edu/cbms-amml/resources/NSF_CBMS_2025_flyer.pdf)
-- [Lecture Slides](https://www.math.emory.edu/~lruthot/workshops/computational-math-ai-2025/) *(placeholder)*
+- [Lecture Slides](https://www.math.emory.edu/~lruthot/workshops/computational-math-ai-2025/)
 
 ## Installation
 
