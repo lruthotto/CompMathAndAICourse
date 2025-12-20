@@ -11,6 +11,7 @@ This repository contains reproducible code examples for the **NSF CBMS 2025: Com
 **Resources:**
 - [Conference Flyer (PDF)](https://www.math.uh.edu/cbms-amml/resources/NSF_CBMS_2025_flyer.pdf)
 - [Lecture Slides](https://www.math.emory.edu/~lruthot/workshops/computational-math-ai-2025/)
+- [Lecture Videos (YouTube)](https://www.youtube.com/playlist?list=PLPre92Pl4X2A5xj5-nNWU1r1pAuwykI1V)
 
 ## Installation
 
@@ -24,6 +25,12 @@ pip install -r requirements.txt
 |----------|-------|-------------|
 | `01-polynomial-double-descent.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/01-polynomial-double-descent.ipynb) | Demonstrates the double descent phenomenon in polynomial curve fitting. Includes Picard plot analysis. |
 | `03-optimization/peaks_optimization.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/03-optimization/peaks_optimization.ipynb) | Neural network optimization on 2D peaks classification. Compares SGD, Adam, and TR-GN across small, lazy/NTK, and mean-field regimes. |
+| `07-sciml/classical-solver.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/07-sciml/classical-solver.ipynb) | Classical CG solver for 2D Darcy flow. Baseline comparison for neural methods. |
+| `07-sciml/pinn.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/07-sciml/pinn.ipynb) | Physics-Informed Neural Networks for solving PDEs without training data. |
+| `07-sciml/operator-learning.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/07-sciml/operator-learning.ipynb) | Fourier Neural Operator (FNO) and DeepONet for learning solution operators. |
+| `08-stochastic-control/stochastic-control.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/08-stochastic-control/stochastic-control.ipynb) | 100D stochastic optimal control. Compares PINN, FBSNN, and NeuralSOC methods. |
+| `09-inverse-problems/dps-gmm.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/09-inverse-problems/dps-gmm.ipynb) | Diffusion Posterior Sampling (DPS) for Bayesian inference on 1D GMM. |
+| `09-inverse-problems/deblurring-cg.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lruthotto/CompMathAndAICourse/blob/main/09-inverse-problems/deblurring-cg.ipynb) | Image deblurring with conjugate gradient methods. |
 
 ## Usage
 
